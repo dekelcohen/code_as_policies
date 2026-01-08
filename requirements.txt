@@ -1,0 +1,11 @@
+numpy
+scipy
+shapely
+astunparse
+pygments
+openai
+pybullet
+imageio==2.4.1
+imageio-ffmpeg
+moviepy
+omegaconf
